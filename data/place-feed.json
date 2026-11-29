@@ -1,14 +1,30 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-11-28T11:51:33.837Z",
+  "syncedAt": "2026-11-29T10:27:51.784Z",
   "news": [
+    {
+      "title": "중산동 헬스장｜운동할 때 거울, 계속 봐야 자세가 좋아질까?",
+      "category": "건강/운동 TIP",
+      "summary": "스쿼트를 하다 말고 옆에 비친 내 모습을 봤어요. 분명 무릎만 보려고 했는데 고개를 돌리는 순간, 몸까지 같이 돌아갑니다. 자세를 보려던 그 순간에 자세가 바뀌어 버린 거죠. 헬스장 거울 앞에 서면 뭘 봐야 할지 은근히 헷갈릴 때가 있어요. 어깨를 보다 보면 발이, 발",
+      "date": "Sun, 29 Nov 2026 11:01:54 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224496723368?fromRss=true&trackingCode=rss"
+    },
+    {
+      "title": "중산동 헬스장｜같은 무게인데 왜 두 번째 세트부터 힘들까?",
+      "category": "건강/운동 TIP",
+      "summary": "첫 번째는 12번. 두 번째는 8번. 레그프레스에 꽂힌 원판은 그대로인데, 누가 뒤에서 하나 더 얹은 것 같아요. ‘오늘 하체가 왜 이러지?’ 하고 한 칸 낮추려는 순간. 방금 얼마나 쉬셨는지 기억나세요? 물 한 모금 마시고 바로 다시 앉았다면, 다음번엔 원판을 빼기 ",
+      "date": "Sun, 29 Nov 2026 11:01:04 +0900",
+      "image": "assets/live/naver-2.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224496722606?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "중산동 헬스장ㅣ운동을 쉬었다가 다시 시작하면 실력이 빨리 돌아오는 이유",
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 여러분의 운동 가이드 1986피트니스 중산점입니다! 혹시 예전에 열심히 운동하다가 몇 달 동안 쉬어본 경험이 있으신가요? 오랜만에 헬스장에 가면 예전보다 무게도 가볍게 느껴지고, 조금만 움직여도 숨이 차곤 하죠. 그런데 신기한 일이 생깁니다. 처음 운동을 ",
       "date": "Sat, 28 Nov 2026 15:32:34 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224495943272?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,24 +32,8 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 여러분의 운동 가이드 1986피트니스 중산점입니다 헬스장에서 운동하다 보면 한 번쯤 이런 경험이 있으실 거예요. 머신에서는 50kg도 거뜬하게 들었는데, 막상 덤벨이나 바벨을 잡으면 훨씬 가벼운 무게도 버겁게 느껴지는 경험이요. 분명 같은 근육을 사용하는데",
       "date": "Sat, 28 Nov 2026 15:31:54 +0900",
-      "image": "assets/live/naver-2.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224495942596?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장 I 운동 중량과 반복 횟수 설정하는 방법, 무조건 무겁게 하면 근육이 커질까?",
-      "category": "건강/운동 TIP",
-      "summary": "헬스장에서 웨이트 트레이닝을 하다 보면 한 번쯤 이런 고민을 해보셨을 겁니다. \"무겁게 5번 하는 게 좋을까?\" \"가볍게 15번 하는 게 더 효과적일까?\" \"언제 무게를 올려야 하는 걸까?\" 분명 꾸준히 헬스장을 방문하고 있는데 생각보다 몸의 변화가 느껴지지 않는다면 ",
-      "date": "Fri, 27 Nov 2026 09:20:24 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224494153210?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장 I 운동 신경이 없는 사람도 몸이 좋아질 수 있을까?",
-      "category": "건강/운동 TIP",
-      "summary": "어릴 때부터 체육 시간이 싫었던 분, 다른 사람의 동작을 따라 하기 어려운 분, 헬스장에서 자세를 배우는 것이 힘든 분들이 한 번쯤 고민하는 부분이 있습니다. \"나는 원래 몸치인데 잘할 수 있을까?\" \"남들보다 재능이 없는데 몸이 좋아질까?\" 운동 신경이 부족하다는 생",
-      "date": "Thu, 26 Nov 2026 09:11:07 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224492600812?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224495942596?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
