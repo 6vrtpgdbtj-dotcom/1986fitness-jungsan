@@ -1,14 +1,22 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-02T16:10:21.278Z",
+  "syncedAt": "2026-12-04T09:42:40.045Z",
   "news": [
+    {
+      "title": "중산동 헬스장 I 인바디 보는 법 체중보다 중요한 수치 5가지",
+      "category": "건강/운동 TIP",
+      "summary": "열심히 헬스장에 다니면서 식단까지 관리하고 있는데 몸무게가 그대로인가요? 반대로 살은 빠졌는데 거울을 보면 생각했던 모습과 달라 고민이신가요? 많은 분들이 다이어트를 시작하면 가장 먼저 체중계 위에 올라갑니다. 하지만 몸을 만드는 과정에서 단순히 몇 kg이 줄었는지보다",
+      "date": "Fri, 04 Dec 2026 09:45:55 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224503613410?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "중산동 헬스장 I 운동 후 술을 마시면 근성장에 어떤 영향이 있을까?",
       "category": "건강/운동 TIP",
       "summary": "열심히 웨이트를 마치고 나면 시원한 맥주 한 잔이 생각날 때가 있습니다. 특히 직장인이라면 퇴근 후 회식이나 친구들과의 약속을 피하기 어려운데요. 이럴 때 자연스럽게 드는 궁금증이 있습니다. ✔ 헬스하고 술을 마시면 효과가 없을까? ✔ 단백질 보충제를 먹으면 괜찮을까?",
       "date": "Wed, 02 Dec 2026 08:37:20 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-2.jpg",
       "url": "https://blog.naver.com/1986fitness3/224500755073?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,7 +24,7 @@
       "category": "건강/운동 TIP",
       "summary": "매일 윗몸일으키기 100개! 그런데 이상하게도 배는 그대로인 것 같고 허리만 아프신가요? 열심히 따라 했는데 달라진 건 없고 오히려 힘만 빠지는 순간이 있죠. 그렇다면 과연 우리는 제대로 하고 있는 걸까요? 오늘은 중산동 헬스장을 알아보고 계시는 분들을 위해 많은 분들",
       "date": "Tue, 01 Dec 2026 09:39:33 +0900",
-      "image": "assets/live/naver-2.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224499335077?fromRss=true&trackingCode=rss"
     },
     {
@@ -24,16 +32,8 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다. 하루 종일 열심히 일하고 드디어 침대에 누웠는데, 편안하기는커녕 오히려 허리가 뻐근했던 경험 있으신가요? 분명 무거운 물건을 들거나 격하게 움직인 것도 아닌데 이상하게 누워 있을수록 불편함이 느껴지기도 합니다. 심지어 주말에 ",
       "date": "Mon, 30 Nov 2026 09:39:42 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224497818142?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장｜운동할 때 거울, 계속 봐야 자세가 좋아질까?",
-      "category": "건강/운동 TIP",
-      "summary": "스쿼트를 하다 말고 옆에 비친 내 모습을 봤어요. 분명 무릎만 보려고 했는데 고개를 돌리는 순간, 몸까지 같이 돌아갑니다. 자세를 보려던 그 순간에 자세가 바뀌어 버린 거죠. 헬스장 거울 앞에 서면 뭘 봐야 할지 은근히 헷갈릴 때가 있어요. 어깨를 보다 보면 발이, 발",
-      "date": "Sun, 29 Nov 2026 11:01:54 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224496723368?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224497818142?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
