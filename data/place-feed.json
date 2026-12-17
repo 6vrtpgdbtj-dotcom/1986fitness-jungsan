@@ -1,14 +1,22 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-16T15:59:40.721Z",
+  "syncedAt": "2026-12-17T03:16:12.713Z",
   "news": [
+    {
+      "title": "중산동 헬스장 I 어린아이는 쉽게 하는 자세를 어른은 왜 못 할까?",
+      "category": "건강/운동 TIP",
+      "summary": "안녕하세요! 1986피트니스 중산점입니다! 어린아이들이 바닥에서 노는 모습을 유심히 관찰해 보신 적 있으신가요? 뒤꿈치를 바닥에 붙인 채 쪼그려 앉거나, 양반다리를 하고 상체를 숙이고, 바닥에서 자유롭게 일어나기도 합니다. 특별히 스트레칭을 배우거나 근력 훈련을 하지 ",
+      "date": "Thu, 17 Dec 2026 09:23:36 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224519833800?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "중산동 헬스장 추천, 실제 회원들이 선택한 1986피트니스 중산점",
       "category": "시설안내",
       "summary": "안녕하세요 :)!! 중산동 건강지킴이 1986피트니스 중산점입니다. 새로운 헬스장을 알아볼 때 여러분은 어떤 부분을 가장 중요하게 생각하시나요? 다양한 기구와 쾌적한 환경, 합리적인 이용료부터 직원들의 친절함까지 고려해야 할 조건이 많다 보니 어디에 등록해야 할지 고민",
       "date": "Wed, 16 Dec 2026 16:39:55 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-2.jpg",
       "url": "https://blog.naver.com/1986fitness3/224519061562?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,7 +24,7 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다. 나이가 들면서 예전보다 걷는 것이 힘들어지거나 계단을 오를 때 쉽게 지치시나요? 조금만 외출해도 다리가 무겁고 오랫동안 서 있는 것이 부담스러워지는 분들도 계실 텐데요. 이러한 변화와 관련하여 주목해야 할 신체 부위가 있습니다",
       "date": "Wed, 16 Dec 2026 09:44:50 +0900",
-      "image": "assets/live/naver-2.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224518469458?fromRss=true&trackingCode=rss"
     },
     {
@@ -24,16 +32,8 @@
       "category": "1986피트니스",
       "summary": "신림역 바레 수업을 찾고 계신가요? 헬로바레 신림역점이 2027년 1월 4일 그랜드 오픈 예정이에요. 사전등록은 2026년 12월 14일부터 2027년 1월 3일까지 진행합니다. 평일 저녁 수업은 오후 6시 30분과 7시 30분이에요. 퇴근 후 도착하기 편한 시간을 정",
       "date": "Tue, 15 Dec 2026 16:58:04 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224517248108?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장 I 천천히 들어 올리는 운동이 더 효과적일까?",
-      "category": "건강/운동 TIP",
-      "summary": "안녕하세요! 중산동 건강지킴이 1986피트니스 중산점입니다. 헬스장에서 웨이트를 하다 보면 같은 기구를 사용하더라도 사람마다 동작의 속도가 다르다는 것을 발견할 수 있습니다. 빠르게 들어 올리는 사람도 있고, 한 번의 동작을 아주 느리게 수행하는 사람도 있는데요. 과연",
-      "date": "Tue, 15 Dec 2026 09:18:13 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224516623774?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224517248108?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
