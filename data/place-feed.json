@@ -1,14 +1,22 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-17T03:16:12.713Z",
+  "syncedAt": "2026-12-18T06:39:11.306Z",
   "news": [
+    {
+      "title": "중산동 헬스장 I 하루 종일 서 있는 것도 운동이 될까? 오래 서서 일하는 분들이 알아야 할 사실",
+      "category": "건강/운동 TIP",
+      "summary": "안녕하세요! 1986피트니스 중산점입니다. 하루 종일 서서 일하다 보면 퇴근할 때쯤 다리가 무겁고 허리까지 뻐근해지곤 합니다. 특히 서비스직, 판매직, 미용업, 의료업 등에 종사하시는 분들은 앉아 있는 시간보다 일어서 있는 시간이 훨씬 길기도 하는데요. 이렇게 몸을 많",
+      "date": "Fri, 18 Dec 2026 09:46:19 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224521264376?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "중산동 헬스장 I 어린아이는 쉽게 하는 자세를 어른은 왜 못 할까?",
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다! 어린아이들이 바닥에서 노는 모습을 유심히 관찰해 보신 적 있으신가요? 뒤꿈치를 바닥에 붙인 채 쪼그려 앉거나, 양반다리를 하고 상체를 숙이고, 바닥에서 자유롭게 일어나기도 합니다. 특별히 스트레칭을 배우거나 근력 훈련을 하지 ",
       "date": "Thu, 17 Dec 2026 09:23:36 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-2.jpg",
       "url": "https://blog.naver.com/1986fitness3/224519833800?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,7 +24,7 @@
       "category": "시설안내",
       "summary": "안녕하세요 :)!! 중산동 건강지킴이 1986피트니스 중산점입니다. 새로운 헬스장을 알아볼 때 여러분은 어떤 부분을 가장 중요하게 생각하시나요? 다양한 기구와 쾌적한 환경, 합리적인 이용료부터 직원들의 친절함까지 고려해야 할 조건이 많다 보니 어디에 등록해야 할지 고민",
       "date": "Wed, 16 Dec 2026 16:39:55 +0900",
-      "image": "assets/live/naver-2.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224519061562?fromRss=true&trackingCode=rss"
     },
     {
@@ -24,16 +32,8 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다. 나이가 들면서 예전보다 걷는 것이 힘들어지거나 계단을 오를 때 쉽게 지치시나요? 조금만 외출해도 다리가 무겁고 오랫동안 서 있는 것이 부담스러워지는 분들도 계실 텐데요. 이러한 변화와 관련하여 주목해야 할 신체 부위가 있습니다",
       "date": "Wed, 16 Dec 2026 09:44:50 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224518469458?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "신림역 바레 첫 수업 가이드｜오픈 사전등록",
-      "category": "1986피트니스",
-      "summary": "신림역 바레 수업을 찾고 계신가요? 헬로바레 신림역점이 2027년 1월 4일 그랜드 오픈 예정이에요. 사전등록은 2026년 12월 14일부터 2027년 1월 3일까지 진행합니다. 평일 저녁 수업은 오후 6시 30분과 7시 30분이에요. 퇴근 후 도착하기 편한 시간을 정",
-      "date": "Tue, 15 Dec 2026 16:58:04 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224517248108?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224518469458?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
