@@ -1,14 +1,22 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-22T01:28:28.130Z",
+  "syncedAt": "2026-12-23T02:24:49.224Z",
   "news": [
+    {
+      "title": "중산동 헬스장 | 겨울에는 왜 식욕이 더 강해질까?",
+      "category": "건강/운동 TIP",
+      "summary": "안녕하세요! 1986피트니스 중산점입니다. 날씨가 추워지기 시작하면 평소보다 자주 배가 고프고, 먹고 싶은 것도 많아지지 않나요? 분명 저녁을 든든하게 먹었는데 따뜻한 간식이 생각나거나 잠들기 전 야식이 당기기도 합니다. 여름에는 별로 관심 없었던 붕어빵, 호떡, 어묵",
+      "date": "Wed, 23 Dec 2026 09:23:35 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224527512080?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "중산동 헬스장 I 같은 무게인데 기구마다 무겁게 느껴지는 이유는?",
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다. 헬스장에서 운동하다 보면 한 번쯤 이런 경험 있으시죠? 분명 어제는 30kg으로 가볍게 진행했던 동작인데, 다른 머신에서 똑같이 30kg을 설정했더니 유독 무겁게 느껴지는 순간! 혹시 하루 사이에 근력이 떨어진 걸까요? 사실 ",
       "date": "Tue, 22 Dec 2026 09:48:20 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-2.jpg",
       "url": "https://blog.naver.com/1986fitness3/224526115742?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,7 +24,7 @@
       "category": "시설안내",
       "summary": "안녕하세요! 중산동 건강지킴이 1986피트니스 중산점입니다 오늘은 저희 센터 자랑을 조금 해볼까 합니다. 중산동 헬스장을 알아보시면서 저희가 보유한 웨이트 기구가 50종이 넘는다는 이야기는 한 번쯤 보셨을 텐데요. 그 많은 기구 중에서 저희가 가장 자랑하고 싶은 다섯 ",
       "date": "Mon, 21 Dec 2026 16:17:52 +0900",
-      "image": "assets/live/naver-2.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224525246223?fromRss=true&trackingCode=rss"
     },
     {
@@ -24,16 +32,8 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다. 열심히 러닝머신을 뛰거나 웨이트를 하던 중 갑자기 하품이 나온 경험 있으신가요? 분명 졸리지도 않고 나름 집중하고 있었는데, 입이 저절로 벌어지면서 눈물까지 맺히곤 합니다. 이럴 때 많은 분들이 산소가 부족해서 나타나는 현상이",
       "date": "Mon, 21 Dec 2026 09:48:56 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224524691530?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장ㅣ겨울 헬스장 복장, 출근길부터 운동 끝날 때까지",
-      "category": "건강/운동 TIP",
-      "summary": "패딩을 벗으면 춥고, 다시 입자니 벌써 덥고. 탈의실 락커 앞에서 팔 한쪽만 빼고 고민한 적 한 번쯤 있으시죠? 출근할 때는 꽁꽁 싸매고 나왔는데, 러닝머신 위에선 그 옷이 왜 그렇게 답답하게 느껴질까요? 겨울 헬스복은 운동할 때와 집에 돌아갈 때까지 생각하면 고르기 ",
-      "date": "Sat, 19 Dec 2026 09:48:09 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224522514390?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224524691530?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
