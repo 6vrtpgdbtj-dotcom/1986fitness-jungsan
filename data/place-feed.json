@@ -1,14 +1,22 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-24T03:18:32.965Z",
+  "syncedAt": "2026-12-24T11:31:03.639Z",
   "news": [
+    {
+      "title": "다리를 꼬는 방향이 항상 같은 이유는? 우리 몸에 숨겨진 비밀",
+      "category": "운동",
+      "summary": "안녕하세요! 1986피트니스 중산점입니다 :) 지금 의자에 앉아 계신다면 자신의 모습을 한번 확인해 보시겠어요? 혹시 무의식적으로 한쪽 무릎을 반대편 위에 올려놓고 계시지는 않나요? 신기하게도 평소와 반대로 다리를 꼬아 보면 어딘가 어색하고 불편한데요. 이는 반복된 생",
+      "date": "Thu, 24 Dec 2026 15:41:40 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224529424099?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "중산동 헬스장  I 오래 앉아 있으면 엉덩이 근육은 어떻게 될까?",
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다 :) 출근해서 의자에 앉고, 점심을 먹을 때도 앉고, 퇴근 후에는 소파에 눕는 일상. 생각해 보면 하루 중 움직이는 시간보다 앉아 있는 시간이 훨씬 긴데요. 그렇다면 우리가 의자에 앉아 있는 동안 엉덩이 근육에는 어떤 변화가 생",
       "date": "Thu, 24 Dec 2026 09:28:20 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-2.jpg",
       "url": "https://blog.naver.com/1986fitness3/224528912718?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,7 +24,7 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다. 날씨가 추워지기 시작하면 평소보다 자주 배가 고프고, 먹고 싶은 것도 많아지지 않나요? 분명 저녁을 든든하게 먹었는데 따뜻한 간식이 생각나거나 잠들기 전 야식이 당기기도 합니다. 여름에는 별로 관심 없었던 붕어빵, 호떡, 어묵",
       "date": "Wed, 23 Dec 2026 09:23:35 +0900",
-      "image": "assets/live/naver-2.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224527512080?fromRss=true&trackingCode=rss"
     },
     {
@@ -24,16 +32,8 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다. 헬스장에서 운동하다 보면 한 번쯤 이런 경험 있으시죠? 분명 어제는 30kg으로 가볍게 진행했던 동작인데, 다른 머신에서 똑같이 30kg을 설정했더니 유독 무겁게 느껴지는 순간! 혹시 하루 사이에 근력이 떨어진 걸까요? 사실 ",
       "date": "Tue, 22 Dec 2026 09:48:20 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224526115742?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장, 1986피트니스 중산점이 자랑하는 운동기구 BEST 5",
-      "category": "시설안내",
-      "summary": "안녕하세요! 중산동 건강지킴이 1986피트니스 중산점입니다 오늘은 저희 센터 자랑을 조금 해볼까 합니다. 중산동 헬스장을 알아보시면서 저희가 보유한 웨이트 기구가 50종이 넘는다는 이야기는 한 번쯤 보셨을 텐데요. 그 많은 기구 중에서 저희가 가장 자랑하고 싶은 다섯 ",
-      "date": "Mon, 21 Dec 2026 16:17:52 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224525246223?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224526115742?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
