@@ -1,14 +1,30 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-25T06:06:34.250Z",
+  "syncedAt": "2026-12-26T05:57:24.550Z",
   "news": [
+    {
+      "title": "복부 지방 빨리 빼는 운동 TOP 5",
+      "category": "건강/운동 TIP",
+      "summary": "많은 분들이 가장 먼저 빼고 싶어 하는 부위가 바로 뱃살입니다. 하지만 복근 운동을 열심히 해도 뱃살이 쉽게 줄어들지 않는 경우가 많습니다. 그 이유는 단순히 복근을 많이 사용한다고 해서 지방이 그 부위에서만 빠지는 것은 아니기 때문입니다. 운동생리학에서는 이를 국소지",
+      "date": "Sat, 26 Dec 2026 09:28:16 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224531163720?fromRss=true&trackingCode=rss"
+    },
+    {
+      "title": "살이 아니라 부종?순환 관리가 중요한 이유",
+      "category": "건강/운동 TIP",
+      "summary": "어제보다 체중이 늘어나고 평소 잘 맞던 바지가 갑자기 꽉 끼었던 경험, 한 번쯤 있으시죠? 특별히 많이 먹지도 않았는데 얼굴은 퉁퉁 부어 있고, 다리는 유독 무겁게 느껴집니다. 이럴 때 대부분의 사람은 살이 쪘다고 생각하는데요. 하지만 우리가 살이라고 생각했던 것 중 ",
+      "date": "Sat, 26 Dec 2026 09:27:51 +0900",
+      "image": "assets/live/naver-2.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224531163407?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "중산동 헬스장 I 산타클로스에게 필요한 근육은 무엇일까? 크리스마스 특별 운동 이야기",
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 중산동 헬스장 1986피트니스 중산점입니다. 모두 메리 크리스마스! 매년 크리스마스가 찾아오면 빠질 수 없는 인물이 있죠. 바로 산타클로스입니다. 무거운 선물 보따리를 메고, 굴뚝을 오르내리며 하룻밤 사이 전 세계를 돌아다니는 산타의 모습을 상상해 보세요.",
       "date": "Fri, 25 Dec 2026 09:12:13 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224530147986?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,24 +32,8 @@
       "category": "운동",
       "summary": "안녕하세요! 1986피트니스 중산점입니다 :) 지금 의자에 앉아 계신다면 자신의 모습을 한번 확인해 보시겠어요? 혹시 무의식적으로 한쪽 무릎을 반대편 위에 올려놓고 계시지는 않나요? 신기하게도 평소와 반대로 다리를 꼬아 보면 어딘가 어색하고 불편한데요. 이는 반복된 생",
       "date": "Thu, 24 Dec 2026 15:41:40 +0900",
-      "image": "assets/live/naver-2.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224529424099?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장  I 오래 앉아 있으면 엉덩이 근육은 어떻게 될까?",
-      "category": "건강/운동 TIP",
-      "summary": "안녕하세요! 1986피트니스 중산점입니다 :) 출근해서 의자에 앉고, 점심을 먹을 때도 앉고, 퇴근 후에는 소파에 눕는 일상. 생각해 보면 하루 중 움직이는 시간보다 앉아 있는 시간이 훨씬 긴데요. 그렇다면 우리가 의자에 앉아 있는 동안 엉덩이 근육에는 어떤 변화가 생",
-      "date": "Thu, 24 Dec 2026 09:28:20 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224528912718?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장 | 겨울에는 왜 식욕이 더 강해질까?",
-      "category": "건강/운동 TIP",
-      "summary": "안녕하세요! 1986피트니스 중산점입니다. 날씨가 추워지기 시작하면 평소보다 자주 배가 고프고, 먹고 싶은 것도 많아지지 않나요? 분명 저녁을 든든하게 먹었는데 따뜻한 간식이 생각나거나 잠들기 전 야식이 당기기도 합니다. 여름에는 별로 관심 없었던 붕어빵, 호떡, 어묵",
-      "date": "Wed, 23 Dec 2026 09:23:35 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224527512080?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224529424099?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
