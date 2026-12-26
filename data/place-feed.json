@@ -1,14 +1,22 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-26T05:57:24.550Z",
+  "syncedAt": "2026-12-26T13:11:05.939Z",
   "news": [
+    {
+      "title": "중산동 헬스장 | 운동 중 체온이 달라지면 콧물이 나는 이유는 무엇일까?",
+      "category": "건강/운동 TIP",
+      "summary": "안녕하세요! 1986피트니스 중산점입니다! 러닝머신 위에서 가볍게 뛰거나 웨이트를 하면서 몸에 열이 오를 때, 갑자기 콧물이 흐르는 경험을 해보신 적 있으신가요? 분명 감기에 걸린 것도 아닌데 계속해서 휴지를 찾게 되고, 활동을 마치고 휴식을 취하면 언제 그랬냐는 듯 ",
+      "date": "Sat, 26 Dec 2026 15:23:58 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224531501645?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "복부 지방 빨리 빼는 운동 TOP 5",
       "category": "건강/운동 TIP",
       "summary": "많은 분들이 가장 먼저 빼고 싶어 하는 부위가 바로 뱃살입니다. 하지만 복근 운동을 열심히 해도 뱃살이 쉽게 줄어들지 않는 경우가 많습니다. 그 이유는 단순히 복근을 많이 사용한다고 해서 지방이 그 부위에서만 빠지는 것은 아니기 때문입니다. 운동생리학에서는 이를 국소지",
       "date": "Sat, 26 Dec 2026 09:28:16 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-2.jpg",
       "url": "https://blog.naver.com/1986fitness3/224531163720?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,7 +24,7 @@
       "category": "건강/운동 TIP",
       "summary": "어제보다 체중이 늘어나고 평소 잘 맞던 바지가 갑자기 꽉 끼었던 경험, 한 번쯤 있으시죠? 특별히 많이 먹지도 않았는데 얼굴은 퉁퉁 부어 있고, 다리는 유독 무겁게 느껴집니다. 이럴 때 대부분의 사람은 살이 쪘다고 생각하는데요. 하지만 우리가 살이라고 생각했던 것 중 ",
       "date": "Sat, 26 Dec 2026 09:27:51 +0900",
-      "image": "assets/live/naver-2.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224531163407?fromRss=true&trackingCode=rss"
     },
     {
@@ -24,16 +32,8 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 중산동 헬스장 1986피트니스 중산점입니다. 모두 메리 크리스마스! 매년 크리스마스가 찾아오면 빠질 수 없는 인물이 있죠. 바로 산타클로스입니다. 무거운 선물 보따리를 메고, 굴뚝을 오르내리며 하룻밤 사이 전 세계를 돌아다니는 산타의 모습을 상상해 보세요.",
       "date": "Fri, 25 Dec 2026 09:12:13 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224530147986?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "다리를 꼬는 방향이 항상 같은 이유는? 우리 몸에 숨겨진 비밀",
-      "category": "운동",
-      "summary": "안녕하세요! 1986피트니스 중산점입니다 :) 지금 의자에 앉아 계신다면 자신의 모습을 한번 확인해 보시겠어요? 혹시 무의식적으로 한쪽 무릎을 반대편 위에 올려놓고 계시지는 않나요? 신기하게도 평소와 반대로 다리를 꼬아 보면 어딘가 어색하고 불편한데요. 이는 반복된 생",
-      "date": "Thu, 24 Dec 2026 15:41:40 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224529424099?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224530147986?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
