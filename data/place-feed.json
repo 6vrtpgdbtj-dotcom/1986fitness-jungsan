@@ -1,14 +1,22 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-29T11:03:53.432Z",
+  "syncedAt": "2026-12-30T07:56:25.162Z",
   "news": [
+    {
+      "title": "중산동 헬스장 I 천국의 계단 20분 vs 러닝머신 40분, 살은 어느 쪽이 더 많이 빠질까?",
+      "category": "건강/운동 TIP",
+      "summary": "헬스장에서 유산소 운동을 시작하기 전, 이런 고민 한 번쯤 해보셨을 텐데요. “짧고 굵게 천국의 계단을 탈까?” “아니면 러닝머신에서 오래 걸을까?” 특히 다이어트를 하고 있다면 같은 노력으로 조금이라도 더 많은 칼로리를 소모하고 싶은 게 당연하죠. 시작한 지 5분 만",
+      "date": "Wed, 30 Dec 2026 09:58:25 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224536330850?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "신림역 헬스장 고민이라면? 퇴근 후 즐기는 클럽스피닝",
       "category": "1986피트니스",
       "summary": "퇴근하고 집에 돌아오면 운동해야겠다는 생각은 들지만, 막상 시작하기는 어려우시죠? 신림역 헬스장을 알아보고 있지만 혼자 하는 운동이 지루하게 느껴졌다면, 음악과 함께 즐기는 새로운 방식은 어떠신가요? 2027년 1월 18일, 클럽사이클 신림역점이 그랜드 오픈을 앞두고 ",
       "date": "Tue, 29 Dec 2026 16:30:48 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-2.jpg",
       "url": "https://blog.naver.com/1986fitness3/224535499952?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,7 +24,7 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 1986피트니스 중산점입니다. 아침에 잠에서 깨어나 기지개를 쭉 켜거나, 오랫동안 앉아 있다가 허리와 어깨를 펴면 나도 모르게 '아, 시원하다!'라는 말이 나오곤 하는데요. 특별히 땀을 흘리거나 힘든 동작을 한 것도 아닌데 개운함이 느껴지는 이유는 무엇일까",
       "date": "Tue, 29 Dec 2026 09:15:07 +0900",
-      "image": "assets/live/naver-2.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224534910247?fromRss=true&trackingCode=rss"
     },
     {
@@ -24,16 +32,8 @@
       "category": "건강/운동 TIP",
       "summary": "안녕하세요! 중산동 헬스장 1986피트니스 중산점입니다. 충분히 자고 일어났는데 오히려 온몸이 무겁고 뻣뻣하게 느껴진 적 있으신가요? 허리를 숙이기도 힘들고 목을 돌리는 것도 불편하며 기지개를 켜야 조금씩 풀리는 듯한 느낌이 들죠. 분명 쉬고 일어났는데 왜 더 불편하게",
       "date": "Mon, 28 Dec 2026 09:22:37 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224533408300?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장ㅣ잠 잘자는 사람이 유리한 이유",
-      "category": "건강/운동 TIP",
-      "summary": "가방엔 챙겨 온 운동복, 휴대폰엔 내일 아침 6시 알람이 보입니다. 그때 친구가 카톡으로 딱 한마디를 보냅니다. “야, 오늘 하체라며?” 희한하죠. 방금 전까지 눈이 스르르 감겼는데 하체라는 두 글자에 갑자기 정신이 번쩍 듭니다. 지금 가서 60분 채울까? 그냥 집에 ",
-      "date": "Sun, 27 Dec 2026 10:31:01 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224532277778?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224533408300?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
