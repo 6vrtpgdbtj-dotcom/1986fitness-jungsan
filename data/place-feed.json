@@ -1,14 +1,22 @@
 {
   "placeId": "1052772360",
   "source": "https://rss.blog.naver.com/1986fitness3.xml",
-  "syncedAt": "2026-12-30T16:09:27.427Z",
+  "syncedAt": "2026-12-31T02:45:16.245Z",
   "news": [
+    {
+      "title": "중산동 헬스장 I 운동을 일주일 쉬면 얼마나 퇴보할까?",
+      "category": "건강/운동 TIP",
+      "summary": "안녕하세요! 1986피트니스 중산점입니다. 연말 모임이나 여행, 갑자기 바빠진 일정 때문에 헬스장에 가지 못했던 경험이 있으신가요? 하루, 이틀 쉬다 보니 어느새 일주일이 지나고, 문득 이런 생각이 듭니다. \"그동안 열심히 만든 근육이 다 사라지는 건 아닐까?\" 결론부",
+      "date": "Thu, 31 Dec 2026 09:42:46 +0900",
+      "image": "assets/live/naver-1.jpg",
+      "url": "https://blog.naver.com/1986fitness3/224537703240?fromRss=true&trackingCode=rss"
+    },
     {
       "title": "헬스장 3개월째, 몸의 변화가 없다면? 지금 PT가 필요한 이유 5가지",
       "category": "1986 트레이너",
       "summary": "안녕하세요! 헬스장에 처음 등록했을 때의 설레는 마음을 기억하시나요? 이번에는 정말 살을 빼야지! 올해는 꼭 멋진 몸을 만들어야지! 굳은 결심과 함께 시작했지만 한 달, 두 달, 세 달이 지나도 기대했던 만큼 변화가 나타나지 않아 고민하고 계시지는 않으신가요? 분명 땀",
       "date": "Wed, 30 Dec 2026 21:23:39 +0900",
-      "image": "assets/live/naver-1.jpg",
+      "image": "assets/live/naver-2.jpg",
       "url": "https://blog.naver.com/1986fitness3/224537186278?fromRss=true&trackingCode=rss"
     },
     {
@@ -16,7 +24,7 @@
       "category": "건강/운동 TIP",
       "summary": "헬스장에서 유산소 운동을 시작하기 전, 이런 고민 한 번쯤 해보셨을 텐데요. “짧고 굵게 천국의 계단을 탈까?” “아니면 러닝머신에서 오래 걸을까?” 특히 다이어트를 하고 있다면 같은 노력으로 조금이라도 더 많은 칼로리를 소모하고 싶은 게 당연하죠. 시작한 지 5분 만",
       "date": "Wed, 30 Dec 2026 09:58:25 +0900",
-      "image": "assets/live/naver-2.jpg",
+      "image": "assets/live/naver-3.jpg",
       "url": "https://blog.naver.com/1986fitness3/224536330850?fromRss=true&trackingCode=rss"
     },
     {
@@ -24,16 +32,8 @@
       "category": "1986피트니스",
       "summary": "퇴근하고 집에 돌아오면 운동해야겠다는 생각은 들지만, 막상 시작하기는 어려우시죠? 신림역 헬스장을 알아보고 있지만 혼자 하는 운동이 지루하게 느껴졌다면, 음악과 함께 즐기는 새로운 방식은 어떠신가요? 2027년 1월 18일, 클럽사이클 신림역점이 그랜드 오픈을 앞두고 ",
       "date": "Tue, 29 Dec 2026 16:30:48 +0900",
-      "image": "assets/live/naver-3.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224535499952?fromRss=true&trackingCode=rss"
-    },
-    {
-      "title": "중산동 헬스장 I 스트레칭을 하면 왜 시원하다고 느낄까? 우리 몸에 일어나는 신기한 변화",
-      "category": "건강/운동 TIP",
-      "summary": "안녕하세요! 1986피트니스 중산점입니다. 아침에 잠에서 깨어나 기지개를 쭉 켜거나, 오랫동안 앉아 있다가 허리와 어깨를 펴면 나도 모르게 '아, 시원하다!'라는 말이 나오곤 하는데요. 특별히 땀을 흘리거나 힘든 동작을 한 것도 아닌데 개운함이 느껴지는 이유는 무엇일까",
-      "date": "Tue, 29 Dec 2026 09:15:07 +0900",
       "image": "assets/live/naver-4.jpg",
-      "url": "https://blog.naver.com/1986fitness3/224534910247?fromRss=true&trackingCode=rss"
+      "url": "https://blog.naver.com/1986fitness3/224535499952?fromRss=true&trackingCode=rss"
     }
   ],
   "photos": []
